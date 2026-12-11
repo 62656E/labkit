@@ -1,0 +1,35 @@
+# pixi environments
+.pixi/*
+!.pixi/config.toml
+
+# Python caches and build output
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Claude Code: keep all Claude config and memory files local
+.claude/
+CLAUDE.md
+CLAUDE.local.md
+
+# Editor and machine settings
+.vscode/
+.idea/
+.DS_Store
+.env
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Local env variants
+.env.*
+!.env.example
+
+# joblib caches if typed_cache is ever pointed at the repo
+cachedir/

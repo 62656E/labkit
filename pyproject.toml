@@ -1,0 +1,34 @@
+[build-system]
+requires = ["flit_core >=3.2,<4"]
+build-backend = "flit_core.buildapi"
+
+[project]
+name = "labkit"
+version = "0.0.1"
+description = "Personal utilities shared across research projects"
+authors = [
+  { name = "Ben Travis" },
+]
+license = { file = "LICENSE" }
+readme = "README.md"
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License"
+]
+requires-python = ">=3.12"
+dependencies = ["joblib>=1.4", "matplotlib>=3.8", "pandas>=2", "scipy>=1.11", "seaborn>=0.13", "statsmodels>=0.14"]
+
+[tool.ruff]
+line-length = 99
+src = ["labkit"]
+
+[tool.ruff.lint]
+extend-select = ["I"]
+
+[tool.ruff.lint.isort]
+known-first-party = ["labkit"]
+force-sort-within-sections = true
+
+[tool.pyrefly]
+project-includes = ["labkit/**/*.py", "tests/**/*.py"]
+python-interpreter-path = ".pixi/envs/default/bin/python"

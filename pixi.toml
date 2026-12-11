@@ -1,0 +1,29 @@
+[workspace]
+authors = ["Benjamin Travis <bet.travis36@live.com>"]
+channels = ["conda-forge"]
+name = "labkit"
+description = "Personal utilities shared across research projects"
+platforms = ["linux-64", "osx-64", "osx-arm64", "win-64"]
+version = "0.0.1"
+
+[dependencies]
+python = "~=3.13.0"
+pip = "*"
+pytest = ">=9.2.0,<10"
+ruff = ">=0.17.3,<0.18"
+pyrefly = ">=1.4.1,<2"
+pandas = ">=3.1.1,<4"
+matplotlib = ">=3.11.2,<4"
+seaborn = ">=0.13"
+types-seaborn = ">=0.13.2.20240417,<0.14"
+joblib = ">=1.6.0,<2"
+scipy = ">=1.18.1,<2"
+statsmodels = ">=0.15.0,<0.16"
+
+[pypi-dependencies]
+labkit = { path = ".", editable = true }
+
+[tasks]
+test = { cmd = "pytest", description = "Run the test suite" }
+lint = { cmd = "ruff check --fix . && ruff format .", description = "Ruff: fix lint issues and sort imports, then format" }
+typecheck = { cmd = "pyrefly check", description = "Type-check with Pyrefly" }
