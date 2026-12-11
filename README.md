@@ -1,8 +1,12 @@
 # labkit
 
-Personal utilities shared across research projects in `~/projects`.
+A small utility library containing functions for commonly performed tasks. 
 
-## Use in a pixi project
+## Install:
+
+To expand into your own personal utility package, an editable install is likely preferable, to prevent repeated pip reinstalls upon code changes.
+
+### Use in a pixi project
 
 Add it as an editable path dependency in that project's `pixi.toml`, then run `pixi install`:
 
@@ -14,7 +18,7 @@ labkit = { path = "../labkit", editable = true }
 Editable means changes here are picked up by every project after a kernel restart, with no
 reinstall.
 
-## Regular install
+### Regular install
 
 To install a fixed copy instead, leave out `editable` in the pixi project:
 
